@@ -1,0 +1,575 @@
+body {
+  margin: 0;
+}
+
+.clear-fix {
+  clear: both;
+}
+
+#home {
+  /* background-color: rgb(188, 245, 245); */
+  height: 50vh;
+  width: 70%;
+  padding: 80px 0;
+  margin: auto;
+}
+
+#home h1 {
+  font-size: 50px;
+}
+
+#home .contact-home {
+  /* background-color: rgb(230, 207, 251); */
+  width: 50%;
+  /* height: 50vh; */
+  float: left;
+  padding-right: 90px;
+}
+
+#home .home.contact-home {
+  font-weight: 400;
+  font-size: x-large;
+}
+
+#home .home-img {
+  /* background-color: rgb(243, 229, 212); */
+  width: 30%;
+  float: right;
+  padding-top: 50px;
+  padding-right: 20px;
+}
+
+#home .home-img img {
+  width: 100%;
+  border-radius: 7%;
+}
+
+#home .contact-home .bt1 {
+  background-color: rgb(37, 37, 37);
+  color: aliceblue;
+  font-weight: bolder;
+  font-size: large;
+  padding: 14px;
+  margin-right: 30px;
+}
+
+#home .contact-home .bt2 {
+  border: 2px solid rgb(192, 174, 174);
+  background-color: white;
+  font-weight: bolder;
+  font-size: x-large;
+  padding: 12px;
+}
+
+/* -------------------------end home--------------- */
+/* --------------------------starr Choose FitCore Gym------------------ */
+#choose-fitcore-gym {
+  /* background-color: aquamarine; */
+  text-align: center;
+  font-size: 20px;
+}
+
+#choose-fitcore-gym .item1 {
+  background-color: rgba(59, 83, 240, 0.156);
+  float: left;
+  width: 27%;
+  margin: 10px;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+#choose-fitcore-gym .item2 {
+  background-color: rgba(156, 228, 230, 0.505);
+  float: left;
+  width: 27%;
+  margin: 10px;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+#choose-fitcore-gym .item3 {
+  background-color: rgba(145, 105, 198, 0.353);
+  float: left;
+  width: 27%;
+  margin: 10px;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+#choose-fitcore-gym .contact {
+  /* background-color: bisque; */
+  width: 70%;
+  margin: auto;
+}
+
+#choose-fitcore-gym .contact .item1 .color-blue {
+  background-color: blue;
+  height: 50px;
+  width: 50px;
+  border-radius: 20px;
+  padding: 15px 20px;
+  margin: auto;
+}
+
+#choose-fitcore-gym .contact .item1 .color-white {
+  background-color: white;
+  height: 45px;
+  width: 45px;
+  border-radius: 10px;
+}
+
+#choose-fitcore-gym .contact .item2 .color-blue {
+  background-color: rgb(73, 144, 98);
+  height: 50px;
+  width: 50px;
+  border-radius: 20px;
+  padding: 15px 20px;
+  margin: auto;
+}
+
+#choose-fitcore-gym .contact .item2 .color-white {
+  background-color: white;
+  height: 45px;
+  width: 45px;
+  border-radius: 50px;
+}
+
+#choose-fitcore-gym .contact .item3 .color-blue {
+  background-color: rgba(127, 88, 172, 0.833);
+  height: 50px;
+  width: 50px;
+  border-radius: 20px;
+  padding: 15px 20px;
+  margin: auto;
+}
+
+#choose-fitcore-gym .contact .item3 .color-white {
+  background-color: white;
+  height: 45px;
+  width: 45px;
+  border-radius: 10px;
+}
+
+#more-than-just-a-gym {
+  /* background-color: blanchedalmond; */
+  width: 80%;
+  margin: auto;
+  padding: 80px 0px 90px 150px;
+}
+
+#more-than-just-a-gym .img {
+  /* background-color: brown; */
+  padding-top: 35px;
+  width: 45%;
+  float: left;
+}
+
+#more-than-just-a-gym .img img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+#more-than-just-a-gym .contact {
+  /* background-color: aquamarine; */
+  width: 40%;
+  float: right;
+  padding-right: 90px;
+}
+
+#more-than-just-a-gym .contact .cont1 {
+  /* background-color: #deb887; */
+  padding-left: 15px;
+  width: 100%;
+  border-left: 3px solid black;
+}
+
+#more-than-just-a-gym .contact .cont2 {
+  /* background-color: burlywood; */
+  padding-left: 15px;
+
+  width: 100%;
+  border-left: 3px solid black;
+}
+
+#more-than-just-a-gym .contact .cont3 {
+  /* background-color: burlywood; */
+  padding-left: 15px;
+
+  width: 100%;
+  border-left: 3px solid black;
+}
+
+/* ------------------------------ end Choose FitCore Gym--------------------------------------- */
+/* <!-- --------------------------start More Than Just a Gym------------------ --> */
+
+#our-members{
+  background-color: #F9FAFB;
+  padding: 40px 0;
+}
+
+#our-members .contact1 {
+  /* background-color: antiquewhite; */
+  width: 75%;
+  margin: auto;
+  height: 100;
+  padding-top: 25px;
+  margin-bottom: 50px;
+}
+
+
+#our-members .titel-our-memers {
+  /* background-color: aquamarine; */
+  text-align: center;
+  padding: 25px 0;
+}
+
+#our-members .contact1 .david{
+  background-color:#EFF6FF;
+  width: 27%;
+  padding:15px 0px 15px 25px;
+  border-radius: 15px;
+    border: 2px solid skyblue;
+    float: left;
+}
+
+#our-members .contact1 .david .img{
+  /* background-color: rgb(16, 69, 51); */
+  width: 25%;
+  float: left;
+}
+
+#our-members .contact1 .david .img img{
+  width: 100%;
+  border-radius: 50%;
+}
+
+#our-members .contact1 .david .titel1{
+  /* background-color: beige; */
+  float: left;
+  width: 50%;
+  padding-left: 30px;
+}
+
+#our-members .contact1 .Mike{
+  background-color: #ECFDF5;
+  width: 27%;
+  padding:15px 0px 15px 30px;
+  border-radius: 15px;
+  border: 2px solid rgb(135, 235, 183);
+  float: left;
+  margin: 0 60px;
+}
+
+#our-members .contact1 .Mike .img{
+  /* background-color: rgb(16, 69, 51); */
+  width: 25%;
+  float: left;
+}
+
+#our-members .contact1 .Mike .img img{
+  width: 100%;
+  border-radius: 50%;
+}
+
+#our-members .contact1 .Mike .titel2{
+  /* background-color: beige; */
+  float: left;
+  width: 50%;
+  padding-left: 30px;
+}
+
+#our-members .contact1 .james{
+  background-color: #FAF5FF;
+  width: 27%;
+  padding:15px 0px 15px 30px;
+  border-radius: 15px  ;
+  border: 2px solid rgba(235, 135, 227, 0.718);
+  float: left;
+}
+
+#our-members .contact1 .james .img{
+  /* background-color: rgb(16, 69, 51); */
+  width: 25%;
+  float: left;
+}
+
+#our-members .contact1 .james .img img{
+  width: 100%;
+  border-radius: 50%;
+}
+
+#our-members .contact1 .james .titel3{
+  /* background-color: beige; */
+  float: left;
+  width: 50%;
+  padding-left: 30px;
+}
+
+#number {
+  background-color:#F1F5F9;
+  width: 70%;
+  margin: auto;
+  border-radius: 10px;
+  padding:20px;
+}
+
+#number .contact-number1{
+  /* background-color: aquamarine; */
+  width: 20%;
+  font-size:20px;
+  float: left;
+  padding-left: 50px;
+}
+
+/* <!-- -------------------------end More Than Just a Gym------------------ --> */
+
+    /* -- -------------------------start Fitness------------------------------  */
+
+
+#fitness{
+  background-color:#F9FAFB;
+  width: 70%;
+  margin: auto;
+  border-radius: 10px;
+    padding: 25px;
+}
+
+.titel-fitness{
+  /* background-color: thistle; */
+  text-align: center;
+  padding: 15px 0;
+  width: 45%;
+  margin: auto;
+}
+
+#fitness .cntact1{
+  /* background-color: bisque; */
+  margin: auto;
+  width: 100%;
+  padding: 20px ;
+}
+
+#fitness .cntact1 .label1{
+  /* background-color: blueviolet; */
+  width: 40%;
+  font-size: 18px;
+  font-weight: bolder;
+float: left;
+padding-left: 15px;
+}
+
+#fitness .cntact1 .label1 input{
+border: 3px solid grey ;
+border-radius:5px;
+font-size:18px;
+width: 70%;
+padding: 25px;
+margin-top: 15px;
+}
+
+#fitness .cntact1 .label2{
+  /* background-color: rgb(206, 183, 228); */
+  width: 40%;
+  font-size: 18px;
+  font-weight: bolder;
+float: right;
+
+}
+
+#fitness .cntact1 .label2 input{
+border: 3px solid grey ;
+border-radius:5px;
+font-size:18px;
+width: 70%;
+padding: 25px;
+margin-top: 15px;
+}
+
+#fitness .cntact1 .label3{
+  /* background-color: rgb(192, 228, 183); */
+  font-size: 18px;
+  font-weight: bolder;
+  padding: 25px ;
+}
+
+#fitness .cntact1 .label3 input{
+border: 3px solid grey ;
+width: 90%;
+border-radius:5px;
+font-size:25px;
+padding: 25px;
+margin-top: 15px;
+}
+
+#fitness .cntact1 .label4{
+  /* background-color: rgb(133, 106, 52); */
+  font-size: 18px;
+  font-weight: bolder;
+  padding: 25px ;
+}
+
+#fitness .cntact1 .label4 input{
+border: 3px solid grey ;
+width: 90%;
+border-radius:5px;
+font-size:25px;
+padding: 25px;
+margin-top: 15px;
+}
+
+#fitness .cntact1 .label5{
+  /* background-color: rgb(74, 133, 52); */
+  font-size: 18px;
+  font-weight: bolder;
+  padding: 25px ;
+}
+
+#fitness .cntact1 .label5 select{
+border: 3px solid grey ;
+width: 95%;
+border-radius:5px;
+font-size:25px;
+padding: 25px;
+margin-top: 15px;
+}
+
+#fitness .cntact1 .label6{
+  /* background-color: rgb(201, 231, 132); */
+  font-size: 18px;
+  font-weight: bolder;
+  padding: 25px ;
+}
+
+#fitness .cntact1 .label6 textarea{
+border: 3px solid grey ;
+width: 90%;
+border-radius:5px;
+font-size:25px;
+padding: 25px;
+margin-top: 15px;
+}
+
+#fitness .cntact1 .bt1{
+  /* background-color: rgb(132, 132, 231); */
+  font-size: 32px;
+  font-weight: bolder;
+  padding: 20px ;
+}
+
+#fitness .cntact1 .bt1 button{
+border: 3px solid grey ;
+background-color: black;
+color: #EFF6FF;
+width:100%;
+border-radius:15px;
+font-size:25px;
+padding: 25px;
+}
+
+#fitness .cntact1 .titel-fitness-p p{
+  /* background-color: aquamarine; */
+  font-size: 18px;
+  font-weight: 18px;
+  text-align: center;
+}
+
+    /* <!-- -------------------------end Fitness----------------- --> */
+/* -----------------------------------start footer------------------------- */
+#footer{
+  background-color:#101828;
+}
+
+#footer .contact{
+  /* background-color: brown; */
+  width: 80%;
+  margin: auto;
+  padding: 50px 30px;
+}
+
+#footer .contact .fitcore{
+  /* background-color: rgb(91, 201, 209); */
+  width: 49%;
+  height: 40vh;
+  float: left;
+}
+#footer .contact h2{
+  /* background-color: rgb(170, 170, 200); */
+font-size: 30px;
+color: #ffffff;
+}
+
+#footer .contact .fitcore p{
+  padding: 15px  ;
+}
+
+#footer .contact p{
+  color: #a2a7a5;
+}
+
+#footer .contact .fitcore span{
+  /* background-color: aqua; */
+  color: #a2a7a5;
+padding: 40px;
+}
+
+#footer .contact .quick-links{
+  /* background-color: rgb(93, 66, 31); */
+  width: 17%;
+  font-size: 20px;
+  padding:0 25px;
+  float: left;
+}
+
+
+#footer .contact .contact-info{
+  /* background-color: rgb(209, 129, 212); */
+  width: 25%;
+  font-size: 20px;
+  padding:0 25px;
+  float: left;
+}
+
+#footer .contact .contact-info .p1 {
+  /* background-color: aqua; */
+  font-size: 25px;
+  font-weight: bolder;
+    color: #ffffff;
+
+}
+
+#footer .contact .contact-info .p2{
+   font-size: 25px;
+  font-weight: bolder;
+    color: #ffffff;
+}
+
+#footer .contact .contact-info .p3{
+   font-size: 25px;
+  font-weight: bolder;
+    color: #ffffff;
+}
+
+#footer .end-contact{
+  /* background-color: aqua; */
+  padding:15px 0 ;
+}
+
+#footer .end-contact .cont1{
+  /* background-color: antiquewhite; */
+  width: 60%;
+  float: left;
+}
+
+#footer .end-contact .cont2{
+  /* background-color: burlywood; */
+  width: 40%;
+  float: left;
+  padding: 15px 0;
+}
+
+#footer .end-contact span{
+  padding: 20px;
+  font-size: 18px;
+    color: #a2a7a5;
+}
+/* -----------------------------------endfooter------------------------- */
